@@ -109,3 +109,61 @@ code {
   white-space: pre-wrap;
   word-break: break-word;
 }
+
+/* SafeToken Page Styles */
+.safetoken-page {
+  font-family: 'Work Sans', sans-serif;
+}
+
+.safetoken-page .font-heading {
+  font-family: 'Manrope', sans-serif;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 1; }
+  50% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(0.95); opacity: 1; }
+}
+
+.safetoken-page .monitoring-pulse {
+  animation: pulse-ring 2s ease-in-out infinite;
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.safetoken-page .slide-up {
+  animation: slide-up 0.5s ease-out forwards;
+}
+
+.safetoken-page .gradient-border {
+  background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+  padding: 2px;
+  border-radius: 12px;
+}
+
+.safetoken-page .glass {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.safetoken-page .risk-meter {
+  background: linear-gradient(90deg, #10b981 0%, #fbbf24 50%, #ef4444 100%);
+  height: 8px;
+  border-radius: 9999px;
+  position: relative;
+}
+
+.safetoken-page .risk-indicator {
+  position: absolute;
+  top: -4px;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  transition: left 0.3s ease;
+}
